@@ -1,0 +1,12 @@
+pandas
+numpy
+yfinance
+scikit-learn
+xgboost
+statsmodels
+prophet
+matplotlib
+seaborn
+tensorflow
+jupyter
+nbformat
